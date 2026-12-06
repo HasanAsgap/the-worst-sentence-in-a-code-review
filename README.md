@@ -1,8 +1,8 @@
 # The Worst Sentence in a Code Review
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node.js](https://img.shields.io/badge/Node-22.18%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![make.fun bounty](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/HasanAsgap/the-worst-sentence-in-a-code-review/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/leaderboard)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/HasanAsgap/the-worst-sentence-in-a-code-review/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
 
 Entry for the make.fun micro-bounty
 [The Worst Sentence in a Code Review](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
@@ -18,9 +18,10 @@ skipped test, the empty PR description.
 
 ## How it works
 
-`main.ts` (Node 22) writes that single line, unchanged, to
-`/output/entry.txt`. The line is a constant, so the program is fully
-deterministic: no input, no clock, no randomness.
+`main.ts` (Node 22) writes that single line, unchanged, to `entry.txt`
+under `MAKEFUN_OUTPUT_DIR` (or `/output` when unset). The line is a
+constant, so the program is fully deterministic: no input, no clock, no
+randomness.
 
 Run it locally:
 
