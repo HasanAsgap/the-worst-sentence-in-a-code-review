@@ -1,0 +1,1 @@
+LGTM — the variable is still called temp, the test is still skipped, and the PR description still just says 'fixes stuff'.
